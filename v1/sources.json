@@ -1,0 +1,635 @@
+{
+  "as_of": "2026-12-29 MSK",
+  "sources": [
+    {
+      "id": 1,
+      "type": "tournament",
+      "rank": "A",
+      "author": "IYPT · IOC",
+      "date": "14.07.2026",
+      "title": "Problems for the 40th IYPT 2027 · 6. Seeing sound",
+      "urls": [
+        "https://iypt.org/iypt-2027-problems/"
+      ],
+      "annotation": "Текст условия. Обязательны круглая рама, резина, динамик, зеркало и удалённый экран. Диапазон частот, координата зеркала и число тонов не предписаны."
+    },
+    {
+      "id": 2,
+      "type": "tournament",
+      "rank": "A",
+      "author": "Всероссийский ТЮФ",
+      "date": "сезон 2026/27",
+      "title": "6. Смотрим на звук",
+      "urls": [
+        "https://iypt.ru/%D0%B7%D0%B0%D0%B4%D0%B0%D1%87%D0%B8/2026/6-%D1%81%D0%BC%D0%BE%D1%82%D1%80%D0%B8%D0%BC-%D0%BD%D0%B0-%D0%B7%D0%B2%D1%83%D0%BA/"
+      ],
+      "annotation": "Официальный перевод, ссылки и раздел гипотез. Идеи ИИ на странице прямо помечены как предложения. Демонстрация и ссылка на Mould ведут к одному видео [34]."
+    },
+    {
+      "id": 3,
+      "type": "tournament",
+      "rank": "A",
+      "author": "CaYPT · Z. Qin, A. Shen",
+      "date": "28.11.2026",
+      "title": "CaYPT 2027 References",
+      "urls": [
+        "https://caypt.org/student-resources/caypt-2027-references/"
+      ],
+      "annotation": "Проверены методика и дата обновления. 25% у № 6 означает пять позиций при шкале 20. Это индикатор наполнения, без оценки полноты науки."
+    },
+    {
+      "id": 4,
+      "type": "tournament",
+      "rank": "A",
+      "author": "CaYPT Committee",
+      "date": "сезон 2027",
+      "title": "6. Seeing sound",
+      "urls": [
+        "https://caypt.org/student-resources/caypt-2027-references/6-seeing-sound/"
+      ],
+      "annotation": "Проверены все пять названий. Главная находка [14], демонстрация [37]. Две ссылки о Хладни относятся к пластинам, ещё одна ведёт к [10]."
+    },
+    {
+      "id": 5,
+      "type": "tournament",
+      "rank": "A",
+      "author": "I. Martchenko, N. Karpenko-Chernikov, A. Zinkevich, A. Mirkin",
+      "date": "16.07.2026",
+      "title": "Preparation to the Young Physicists’ Tournaments’ 2027",
+      "urls": [
+        "https://tmfcr.cz/40/pdf/kit.pdf",
+        "https://studylib.net/doc/28702133/fdd-2027-iypt-reference-kit",
+        "https://kit.ilyam.org/"
+      ],
+      "annotation": "Черновик, с. 31–35 PDF, текст и библиография. Даты и ID роликов сопоставлены с копией. Подборка даёт аналоги и темы поиска, данные команды отсутствуют."
+    },
+    {
+      "id": 6,
+      "type": "tournament",
+      "rank": "A",
+      "author": "New Zealand Young Physicists’ Trust",
+      "date": "сезон 2027",
+      "title": "NZYPT 2027 problems · 4. Seeing sound",
+      "urls": [
+        "https://iypt.org.nz/?page_id=458"
+      ],
+      "annotation": "Сверен текст национальной подборки. Совпадает с международным, но номер 4. Для поиска местных выступлений нужен также этот номер."
+    },
+    {
+      "id": 7,
+      "type": "tournament",
+      "rank": "A",
+      "author": "GYPT",
+      "date": "сезон 2027",
+      "title": "06 Seeing sound",
+      "urls": [
+        "https://www.gypt.org/aufgaben/06-seeing-sound.html",
+        "https://www.gypt.org/aufgaben.html"
+      ],
+      "annotation": "Карточка в поисковом индексе и список задач. Вопросы о Gummimembran и положении зеркала. Самостоятельный отчёт с данными не найден."
+    },
+    {
+      "id": 8,
+      "type": "tournament",
+      "rank": "A",
+      "author": "Shanghai Normal University · phylab, хост",
+      "date": "сезон 2027",
+      "title": "2027年第40届IYPT赛题与参考翻译及浅析 · 看见声音",
+      "urls": [
+        "https://phylab.shnu.edu.cn/_upload/article/files/6e/0e/0ad479ae46c9a9f4a58a4b16c347/ed74bae5-8aa3-44fc-9932-b3a82ba57e55.pdf"
+      ],
+      "annotation": "PDF, с. 5, перевод и краткий анализ. Предложены оси, спектр, время стабилизации, масса клея. Указано ограничение однотонной модели. Серии измерений нет."
+    },
+    {
+      "id": 9,
+      "type": "tournament",
+      "rank": "A",
+      "author": "Московский ТЮФ · МФТИ",
+      "date": "30.11.2026",
+      "title": "Московский турнир юных физиков · Финальный бой",
+      "urls": [
+        "https://mos.iypt.ru/",
+        "https://results.iypt.ru/MOSYPT2026/rounds/51/"
+      ],
+      "annotation": "Страница результатов подтверждает «Смотрим на звук» в третьем действии финала. Протокол по второй ссылке не открылся. Слайды, автора доклада и выводы по баллам не восстанавливаем."
+    },
+    {
+      "id": 10,
+      "type": "tournament",
+      "rank": "B",
+      "author": "Hassan Bagheri · PhysicsMe",
+      "date": "сезон 2027",
+      "title": "Problem 6 IYPT 2027: Seeing sound",
+      "urls": [
+        "https://physicsme.ir/en/iypt/2027/seeing-sound-en/"
+      ],
+      "annotation": "Открытые условие и список ресурсов, включая Russell и MIT. Регионально ограниченный раздел не проверен. Наличие решения внутри неизвестно."
+    },
+    {
+      "id": 11,
+      "type": "tournament",
+      "rank": "B",
+      "author": "IYPT Archive",
+      "date": "без даты",
+      "title": "Solutions",
+      "urls": [
+        "https://archive.iypt.org/solutions/"
+      ],
+      "annotation": "Проверены описание коллекции и поиск точной фразы Seeing sound. Совпадений в доступном тексте нет. Вложения под иными названиями могли остаться вне индекса."
+    },
+    {
+      "id": 12,
+      "type": "tournament",
+      "rank": "C",
+      "author": "Bai’s IYPT Physics Lab · YouTube",
+      "date": "сезон 2027",
+      "title": "IYPT 2027 Q6: Seeing Sound / See Sound with a Laser",
+      "urls": [
+        "https://www.youtube.com/channel/UCpmpq6kCNBdlGxNvbCZSzvw"
+      ],
+      "annotation": "В индексе канала видна запись 17:31. Прямая ссылка на выпуск не подтверждена. Старая версия страницы имеет имя IYPTTutor. Учитывается как указатель канала, отдельно от видео [33]."
+    },
+    {
+      "id": 13,
+      "type": "article",
+      "rank": "A",
+      "author": "N. P. Truncale, M. T. Graham",
+      "date": "2014",
+      "title": "Visualizing Sound with an Electro-Optical Eardrum",
+      "urls": [
+        "https://www.scranton.edu/about/images/landings/2015/committed/ThePhysicsTeacher_Truncale_vol_52iss_276_1.pdf",
+        "https://doi.org/10.1119/1.4862107"
+      ],
+      "annotation": "The Physics Teacher 52. Текст, табл. I и рис. 5, с. 78. Зеркало 5 см, радиус мембраны 5,8 см. Полезно сравнение контакта и подвеса. Механизм переключения не установлен."
+    },
+    {
+      "id": 14,
+      "type": "article",
+      "rank": "A",
+      "author": "H. Ş. Kızılcık, V. Damlı",
+      "date": "2018",
+      "title": "A simple Lissajous curves experimental setup",
+      "urls": [
+        "https://avesis.gazi.edu.tr/yayin/21745a7e-1850-4830-a43b-f83865286894/a-simple-lissajous-curves-experimental-setup",
+        "https://doi.org/10.1088/1361-6552/aaab9e"
+      ],
+      "annotation": "Physics Education 53. Аннотация Gazi. Смартфон, колонка, шарик и зеркало. Объяснение через две частоты требует проверки спектра в установившемся режиме. Время наблюдения неизвестно."
+    },
+    {
+      "id": 15,
+      "type": "article",
+      "rank": "A",
+      "author": "M. A. de Moura, E. A. C. Curvo, A. F. S. de Assis, M. P. de Barros",
+      "date": "2017",
+      "title": "Visualize a sua voz: uma proposta para o ensino de ondas sonoras",
+      "urls": [
+        "https://portal.amelica.org/ameli/journal/509/5094443013/html/",
+        "https://doi.org/10.26843/rencima.v8i1.1183"
+      ],
+      "annotation": "REnCiMa 8, 182–200. Фрагмент инструкции в индексе и библиография. Банка, шарик, зеркало по центру. Голос даёт широкий спектр. Нет проверенной калибровки угла."
+    },
+    {
+      "id": 16,
+      "type": "article",
+      "rank": "A",
+      "author": "L. Dong, M. Grissom, F. T. Fisher",
+      "date": "2015",
+      "title": "Resonant frequency of mass-loaded membranes for vibration energy harvesting applications",
+      "urls": [
+        "https://www.aimspress.com/article/doi/10.3934/energy.2015.3.344?viewType=HTML",
+        "https://doi.org/10.3934/energy.2015.3.344"
+      ],
+      "annotation": "AIMS Energy 3, 344–359. Аннотация издателя. Сравнение модели, ANSYS и опыта с центральной массой. Применимо к сдвигу частоты. Вращение бокового зеркала требует расширения."
+    },
+    {
+      "id": 17,
+      "type": "article",
+      "rank": "A",
+      "author": "R. Worland",
+      "date": "2010",
+      "title": "Normal modes of a musical drumhead under non-uniform tension",
+      "urls": [
+        "https://pubmed.ncbi.nlm.nih.gov/20058997/",
+        "https://doi.org/10.1121/1.3268605"
+      ],
+      "annotation": "JASA 127, 525–533. Индексированная аннотация PubMed. Спекл-интерферометрия и расчёт, расщепление пары (1,1) при неоднородном натяжении. Числа для латекса неизвестны."
+    },
+    {
+      "id": 18,
+      "type": "article",
+      "rank": "A",
+      "author": "G. Sathej, R. Adhikari",
+      "date": "2008 · препринт",
+      "title": "The eigenspectra of Indian musical drums",
+      "urls": [
+        "https://arxiv.org/pdf/0809.1320",
+        "https://doi.org/10.1121/1.3058632",
+        "https://arxiv.org/abs/0809.1320"
+      ],
+      "annotation": "PDF и карточка arXiv, рис. 6, 7 и 9. Радиус и смещение области повышенной плотности меняют спектр. Нагрузка плавная, её жёсткость и закреплённое зеркало не моделируются."
+    },
+    {
+      "id": 19,
+      "type": "article",
+      "rank": "A",
+      "author": "K. Yasuda, T. Torii",
+      "date": "1986",
+      "title": "A Nonlinear Nonsymmetric Forced Oscillation in a Circular Membrane",
+      "urls": [
+        "https://doi.org/10.1299/kikaic.52.294",
+        "https://www.jstage.jst.go.jp/browse/kikaic1979/52/473/_contents/-char/en"
+      ],
+      "annotation": "JSME C 52, 294–301. Индекс аннотации J-STAGE. Две повёрнутые на 90° моды в квадратуре дают бегущую волну у резонанса. Порог для школьной системы неизвестен."
+    },
+    {
+      "id": 20,
+      "type": "article",
+      "rank": "A",
+      "author": "M. Gzal, A. F. Vakakis, O. V. Gendelman",
+      "date": "2024",
+      "title": "Vibroacoustics of a membrane-finite cavity resonator: Traditional and alternative approaches for analysis",
+      "urls": [
+        "https://cris.technion.ac.il/en/publications/vibroacoustics-of-a-membrane-finite-cavity-resonator-traditional-/",
+        "https://doi.org/10.1016/j.jsv.2023.118214"
+      ],
+      "annotation": "JSV 573, 118214. Индекс аннотации Technion. Полость может повышать или понижать частоты, менять формы. Глубина существенна. Открытый зазор требует другой границы."
+    },
+    {
+      "id": 21,
+      "type": "article",
+      "rank": "B",
+      "author": "L. Poláček, J. Jurmanová, Z. Navrátil",
+      "date": "2019",
+      "title": "Laser galvo mirrors: perfect instrument for the demonstration of Lissajous figures",
+      "urls": [
+        "https://doi.org/10.1088/1361-6552/ab248f",
+        "https://www.muni.cz/en/research/publications/1588357"
+      ],
+      "annotation": "Physics Education 54. Фрагмент аннотации IOP и [05]. Два управляемых зеркала позволяют задать независимые координаты. Параметры мембраны отсутствуют."
+    },
+    {
+      "id": 22,
+      "type": "article",
+      "rank": "B",
+      "author": "J. Quereda, M. Ramón, B. Silva, J. J. Hinarejos, J. G. Rodrigo, D. Farías",
+      "date": "2011",
+      "title": "Calibrating the frequency of tuning forks by means of Lissajous figures",
+      "urls": [
+        "https://doi.org/10.1119/1.3546095",
+        "https://www.fachportal-paedagogik.de/literatur/vollanzeige.html?FId=3139407"
+      ],
+      "annotation": "AJP 79, 517–520. Запись и фрагменты текста. Относительный фазовый дрейф годится для сравнения частот. Точность камертонного метода на камеру без проверки не переносится."
+    },
+    {
+      "id": 23,
+      "type": "reference",
+      "rank": "A",
+      "author": "S. Errede · University of Illinois",
+      "date": "2017",
+      "title": "Vibrations of Ideal Circular Membranes (e.g. Drums) and Circular Plates",
+      "urls": [
+        "https://courses.physics.illinois.edu/phys406/sp2017/Lecture_Notes/P406POM_Lecture_Notes/P406POM_Lect4_Part2.pdf"
+      ],
+      "annotation": "PDF, начало лекции. Радиальная функция Бесселя и угловая пара синус–косинус. Основа нумерации. Не учитывает конкретную податливость клея."
+    },
+    {
+      "id": 24,
+      "type": "reference",
+      "rank": "A",
+      "author": "D. A. Russell · Penn State",
+      "date": "1998, обновлено 2018",
+      "title": "Vibrational Mode Shapes of a Circular Membrane",
+      "urls": [
+        "https://www.acs.psu.edu/drussell/demos/membranecircle/circle.html"
+      ],
+      "annotation": "Проверены текстовые описания форм и отношение 1,593. Дипольный характер (1,1) объясняет слабую связь с равномерным давлением. Без наклеенной массы."
+    },
+    {
+      "id": 25,
+      "type": "reference",
+      "rank": "A",
+      "author": "Exploratorium · Teacher Institute",
+      "date": "без даты",
+      "title": "Vocal Visualizer",
+      "urls": [
+        "https://www.exploratorium.edu/snacks/vocal-visualizer"
+      ],
+      "annotation": "Текст инструкции. Пластиковое зеркало около 1 см² между центром и краем. Проверка роли координаты. Голос и трубка не обеспечивают одинаковое давление при смене частоты."
+    },
+    {
+      "id": 26,
+      "type": "reference",
+      "rank": "B",
+      "author": "UFPA · LABDEMON",
+      "date": "без даты",
+      "title": "Enxergando a voz",
+      "urls": [
+        "https://www.labdemon.ufpa.br/ondulatoria/enxergando-a-voz"
+      ],
+      "annotation": "Фрагмент университетского описания. Шарик или латексная перчатка на трубе. Доступный вариант смены материала. Ни натяжение, ни спектр голоса не зафиксированы."
+    },
+    {
+      "id": 27,
+      "type": "reference",
+      "rank": "B",
+      "author": "University of Texas at Austin",
+      "date": "17.06.2026",
+      "title": "3D40.45 · Laser Visualization of Sound",
+      "urls": [
+        "https://lecturedemos.ph.utexas.edu/demo/352"
+      ],
+      "annotation": "Текст карточки. Шарик на стакане и наклеенное зеркало, наблюдение следа. Пригодно для обсуждения интеграции по времени. Открытый луч из инструкции не воспроизводить."
+    },
+    {
+      "id": 28,
+      "type": "reference",
+      "rank": "B",
+      "author": "University of Maryland",
+      "date": "17.06.2014",
+      "title": "G1-74: Lissajous Figures – Laser and Loudspeaker",
+      "urls": [
+        "https://lecdem.physics.umd.edu/g/g1/g1-74.html"
+      ],
+      "annotation": "Карточка демонстрации. Специальный ортогональный подвес зеркала перед динамиком создаёт две степени свободы. Его собственные оси нельзя приписать круглой мембране."
+    },
+    {
+      "id": 29,
+      "type": "reference",
+      "rank": "B",
+      "author": "Circuit Cellar Staff",
+      "date": "03.03.2020",
+      "title": "Laser Spirograph",
+      "urls": [
+        "https://circuitcellar.com/design-contest/laser-spirograph/"
+      ],
+      "annotation": "Текст о конкурсном устройстве 2003 года. Два вращающихся зеркала, разные скорости. Хороший контроль кинематики. Звуковая передаточная функция мембраны здесь отсутствует."
+    },
+    {
+      "id": 30,
+      "type": "reference",
+      "rank": "C",
+      "author": "Н. А. Силаева · Квант",
+      "date": "1972",
+      "title": "Фигуры Лиссажу · № 7",
+      "urls": [
+        "https://kvant.mccme.ru/1972/07/figury_lissazhu.htm",
+        "https://www.kvant.digital/rubricators/thematic/physics/?page=13"
+      ],
+      "annotation": "Библиография [05] и рубрикатор. Для поиска школьного изложения по-русски. Конечная страница в индексах расходится, полный текст не проверен. Формулы в досье выведены независимо."
+    },
+    {
+      "id": 31,
+      "type": "reference",
+      "rank": "A",
+      "author": "UK Health Security Agency",
+      "date": "18.03.2025",
+      "title": "Laser radiation: safety advice",
+      "urls": [
+        "https://www.gov.uk/government/publications/laser-radiation-safety-advice/laser-radiation-safety-advice"
+      ],
+      "annotation": "Официальный текст, раздел о классе 2 и неверной маркировке указок. Длительное наблюдение пучка опасно. По цвету и надписи на корпусе класс не устанавливают."
+    },
+    {
+      "id": 32,
+      "type": "reference",
+      "rank": "A",
+      "author": "Princeton University · EHS",
+      "date": "без даты",
+      "title": "Section 4: Laser Control Measures",
+      "urls": [
+        "https://ehs.princeton.edu/laboratory-research/laboratory-safety/laser-safety/laser-safety-training-guide/section-4-laser"
+      ],
+      "annotation": "Разделы о защитных кожухах, блокировках и поглотителях. Использованы инженерные принципы. Конкретную самоделку источник не сертифицирует."
+    },
+    {
+      "id": 33,
+      "type": "video",
+      "rank": "C",
+      "author": "Bai’s IYPT Physics Lab · YouTube",
+      "date": "06.08.2026",
+      "title": "IYPT 2027 6. Seeing sound (Competition Materials)",
+      "urls": [
+        "https://www.youtube.com/watch?v=6gvGvVWozV4"
+      ],
+      "annotation": "Описание и дата в индексе. Предложены материалы и файлы моделирования по обращению. Содержание файлов, наблюдения и качество решения не подтверждены."
+    },
+    {
+      "id": 34,
+      "type": "video",
+      "rank": "A",
+      "author": "Steve Mould · YouTube",
+      "date": "28.09.2017",
+      "title": "Laser + mirror + sound",
+      "urls": [
+        "https://www.youtube.com/watch?v=C-V1uXeyGmg"
+      ],
+      "annotation": "Описание автора и дата [05]. Динамик движет зеркалом, на экране возникают узоры. Есть отсылка к генератору. Геометрия и спектр по описанию не установлены."
+    },
+    {
+      "id": 35,
+      "type": "video",
+      "rank": "A",
+      "author": "Signals Music Studio · YouTube",
+      "date": "09.03.2018",
+      "title": "Turn Your Notes into Geometric Art [LASER CYMATICS]",
+      "urls": [
+        "https://www.youtube.com/watch?v=tnzbHtYYLV0"
+      ],
+      "annotation": "Описание автора и дата [05]. Шарик над динамиком, приклеенное зеркало, синтезатор, гитара и голос. Полезно для многочастотного опыта. Калибровка не подтверждена."
+    },
+    {
+      "id": 36,
+      "type": "video",
+      "rank": "A",
+      "author": "Exploratorium Teacher Institute · YouTube",
+      "date": "10.04.2015",
+      "title": "Visualize lissajous patterns with a pocket laser and your own voice – Science Snacks activity",
+      "urls": [
+        "https://www.youtube.com/watch?v=NBxUKzOHFF0"
+      ],
+      "annotation": "Описание и метаданные. Гудение, речь и пение в Vocal Visualizer [25]. Изменяются и высота, и тембр. Чистый синус не гарантирован."
+    },
+    {
+      "id": 37,
+      "type": "video",
+      "rank": "B",
+      "author": "Dan Russell · YouTube",
+      "date": "30.03.2009",
+      "title": "Circular Membrane (drum head) Vibration",
+      "urls": [
+        "https://www.youtube.com/watch?v=v4ELxKKT5Rw"
+      ],
+      "annotation": "Описание и метаданные. Стробоскоп делает различимыми разные формы барабанной мембраны. Демонстрация пространственной моды, данных об угле зеркала нет."
+    },
+    {
+      "id": 38,
+      "type": "video",
+      "rank": "B",
+      "author": "Homemade Science with Bruce Yeany · YouTube",
+      "date": "29.04.2017",
+      "title": "Sound Visualizer & Chladni Patterns Formed on a Plastic Bucket // Homemade Science with Bruce Yeany",
+      "urls": [
+        "https://www.youtube.com/watch?v=eskZ3OORfYM"
+      ],
+      "annotation": "Описание и метаданные. Сопоставлены визуализатор и фигуры на ведре. Общая тема вибраций не делает узловые линии траекторией луча."
+    },
+    {
+      "id": 39,
+      "type": "video",
+      "rank": "C",
+      "author": "Ремонтный мастер-герой-волшебник · RUTUBE",
+      "date": "18.06.2026 по [05]",
+      "title": "Фигуры Лиссажу с помощью лазера и звука - наши лучшие физические опыты.",
+      "urls": [
+        "https://rutube.ru/video/d71ca2a1cb10f7b806a759d66e34400e/"
+      ],
+      "annotation": "Запись в [05], с. 32. Прямая страница не открылась. Тип подвеса, длительность и содержание опыта независимо не подтверждены."
+    },
+    {
+      "id": 40,
+      "type": "video",
+      "rank": "C",
+      "author": "Bilibili · канал не подтверждён",
+      "date": "дата не установлена",
+      "title": "IYPT/CUPT2027一个视频教会你看见声音Seeing sound实验演示。",
+      "urls": [
+        "https://www.bilibili.com/zh-Hans/video/BV1wa3D6CEs6/"
+      ],
+      "annotation": "Индекс названия и прямая ссылка. Заявлена демонстрация задачи сезона 2027. Соседние рекомендации не служат описанием ролика. Кадры и численные результаты не проверены."
+    },
+    {
+      "id": 41,
+      "type": "article",
+      "rank": "A",
+      "author": "C. R. Cena, O. C. N. Pereira, V. M. Pereira, T. A. Canassa, R. C. Viscovini",
+      "date": "2014",
+      "title": "Uma abordagem teórica e experimental do oscilador harmônico em duas dimensões utilizando as curvas de Lissajous",
+      "urls": [
+        "https://www.sbfisica.org.br/rbef/pdf/362302.pdf",
+        "https://doi.org/10.1590/S1806-11172014000200002"
+      ],
+      "annotation": "RBEF 36, 2302. Текст PDF, с. 5–8, описание рис. 3–5 и таблиц 1–2. Три зеркала на латексе, слабый эффект в центре. Овальная граница. Измеренных спектров обеих осей в проверенном фрагменте нет."
+    },
+    {
+      "id": 42,
+      "type": "reference",
+      "rank": "B",
+      "author": "Yuzuriha Inori · Physics Stack Exchange",
+      "date": "18.01.2019",
+      "title": "Laser creating weird patterns on screen when reflected from a vibrating membrane",
+      "urls": [
+        "https://physics.stackexchange.com/questions/455155/laser-creating-weird-patterns-on-screen-when-reflected-from-a-vibrating-membrane"
+      ],
+      "annotation": "Текст вопроса. В центре над динамиком наблюдали изменение эллипса вплоть до точки при росте частоты. Полезный пример для проверки невидимого резонанса. Автор не приводит калибровку и спектр входа."
+    },
+    {
+      "id": 43,
+      "type": "reference",
+      "rank": "B",
+      "author": "CSAAPT · архив Fall 2019",
+      "date": "2019 по каталогу",
+      "title": "Sound visualizer",
+      "urls": [
+        "https://www.csaapt.org/uploads/Fall2019/KharidehalCSAAPT.pdf"
+      ],
+      "annotation": "Индекс PDF, с. 1. Открытая ёмкость, шарик, лёгкое зеркало. Описано влияние амплитуды и частоты звука. Фамилия в имени файла не принята за подтверждённое авторство. Чисел для переноса нет."
+    },
+    {
+      "id": 44,
+      "type": "reference",
+      "rank": "B",
+      "author": "E. W. Weisstein · Wolfram MathWorld",
+      "date": "без даты",
+      "title": "Lissajous Curve",
+      "urls": [
+        "https://mathworld.wolfram.com/LissajousCurve.html"
+      ],
+      "annotation": "Текст по ссылке из библиографии [41]. Условие периодичности при рациональном отношении ненулевых частот. Альтернативный термин Bowditch curves. Причины возникновения двух частот не рассматриваются."
+    }
+  ],
+  "queries": [
+    "ТЮФ 2027 \"Смотрим на звук\" решение",
+    "2027 物理学术竞赛 看见声音 激光 薄膜 IYPT 解题",
+    "\"seeing sound\" laser membrane mirror Lissajous paper DOI",
+    "\"seeing sound\" 2027 reference kit iypt nz ypt pdf",
+    "\"seeing sound\" IYPT 2027 solution experiment youtube",
+    "site:arxiv.org membrane circular vibration drum modes experimental splitting mass",
+    "\"laser\" \"membran\" Schwingungen Gummimembran Spiegel Lissajous Physik Versuch",
+    "nonlinear circular rubber membrane forced vibrations asymmetric modes experimental internal resonance pdf",
+    "circular membrane air loading experimental vibration modes added mass frequency pdf drum membrane laser vibrometry",
+    "\"лазерная визуализация звука\" мембрана Миронов фигуры исследование",
+    "\"membrane\" \"laser\" \"espelho\" padrões som osciloscópio artigo laser figuras Lissajous",
+    "\"A simple Lissajous curves experimental setup\" mirrors",
+    "site:rutube.ru \"Смотрим на звук\" ТЮФ лазер",
+    "site:youtube.com seeing sound iypt 2027 membrane experiment -materials",
+    "site:vk.com ТЮФ 2027 \"Смотрим на звук\"",
+    "site:kit.ilyam.org 2027 IYPT reference kit",
+    "\"circular membrane\" \"attached\" eccentric mass modes point mass frequencies paper",
+    "site:edu laser safety class 2 specular reflections beam stops enclosure",
+    "\"membrane\" experimental drum nonuniform tension splitting degenerate modes pdf Worland",
+    "\"circular membrane\" \"nonlinear\" Yasuda vibrations traveling wave experiments circular membrane Jstage",
+    "\"Visualize a sua voz\" laser membrana espelho oscilação som física",
+    "Worland nonuniform tension normal modes DOI 2010",
+    "\"A Nonlinear Nonsymmetric Forced Oscillation in a Circular Membrane\" doi",
+    "\"Seeing Sound\" laser sound mirror balloon patterns nonlinear Lissajous experimental Fourier paper",
+    "\"seeing sound\" \"NZYPT\" solution 2027 report physics",
+    "\"Laser + mirror + sound\" Steve Mould youtube 2017 membrane speaker",
+    "\"Turn Your Notes into Geometric Art\" Signals laser mirror youtube",
+    "site:youtube.com \"Sound Visualizer\" \"Bruce Yeany\" bucket",
+    "site:youtube.com \"Visualize lissajous patterns\" voice exploratorium",
+    "\"6gvGvVWozV4\" IYPT youtube",
+    "site:youtube.com \"Circular Membrane (drum head) Vibration\" Dan Russell",
+    "site:gov.uk laser class 2 visible 1 mw pointers",
+    "\"circular membrane\" point mass attached eigenfrequencies DOI concentrated masses vibration experimental",
+    "\"laser spirograph\" motors mirrors physics teacher Bellof abstract",
+    "\"Laser galvo mirrors\" Lissajous demonstration Polacek abstract",
+    "\"membrane\" drum head forced \"laser\" modes Bessel circular university lecture notes Errede",
+    "circular membrane air coupled enclosure backed cavity eigenfrequency membrane DOI analytical experimental",
+    "\"membrane\" air cavity coupled modes experimental circular membrane backed by air cavity \"doi\" membrane backed ZHAO",
+    "site:api.crossref.org \"10.1088/1361-6552/aaab9e\"",
+    "site:scranton.edu \"mirror\" membrane eardrum laser frequency poster Scranton",
+    "site:scholar.google.com \"A simple Lissajous curves experimental setup\"",
+    "\"Visualizing Sound\" membrane mirror Truncale laser patterns \"Hz\"",
+    "\"Visualizing Sound with an Electro-Optical Eardrum\" doi laser Truncale",
+    "\"Visualize a sua voz\" Moura Curvo doi renCima",
+    "\"seeing sound\" IYPT 2027 slides pdf \"laser\" presentation theory results site:bilibili.com OR site:youtube.com OR site:slideshare.net",
+    "\"IYPT 2027\" \"Seeing Sound\" laser site:youtube.com/watch Q6 physics lab",
+    "\"看见声音\" \"IYPT\" 2027 第六题 实验 视频 B站",
+    "\"Смотрим на звук\" ТЮФ доклад 2027 site:rutube.ru/video OR site:vkvideo.ru OR site:youtube.com/watch",
+    "\"IYPT 2027 Q6\" \"See Sound with a Laser\" Bai YouTube",
+    "site:bilibili.com/video \"IYPT2027 第6题\" 看见声音 声波驱动",
+    "site:bilibili.com/video \"CUPT2027.06\" \"看见声音\" 仿真分享",
+    "site:youtube.com \"IYPT 2027 Q6: Seeing Sound | See Sound with a Laser\" -channel",
+    "site:youtube.com Truncale periodic mode switching laser membrane eardrum",
+    "\"mirror on a membrane\" ucsc physics laser sound demonstration",
+    "site:youtube.com \"8 CRAZY experiments with SOUND\" laser mirror",
+    "site:iypt.ru \"лазер\" \"мембрана\" архив задач ТЮФ 2027 видео",
+    "\"TheTruncale\" \"eardrum\" laser mode switching youtube",
+    "site:youtube.com \"Колебания Фигуры Лиссажу на лазере\"",
+    "\"mass loaded\" \"circular membrane\" mirror laser electro optical eardrum vibration laser Lissajous DOI",
+    "\"Силаева\" \"Фигуры Лиссажу\" 1972 квант эллипс",
+    "\"laser\" membrane rubber mirror laser oscilloscope DIY sound resonance mirror side position laser figures site:edu",
+    "\"figuras\" \"curvas de Lissajous\" oscilador harmônico duas dimensões laser espelhos 2014 DOI",
+    "\"Фигуры Лиссажу с помощью лазера и звука\" site:rutube.ru/video",
+    "\"Calibrating the frequency of tuning forks\" Lissajous abstract laser accuracy",
+    "site:iypt.org \"membrane\" 2027 \"laser\" old problems archive IYPT",
+    "\"Смотрим на звук\" 2026 турнир физиков эксперимент презентация ТЮФ мембрана команда видео -site:iypt.ru",
+    "site:iypt.org.nz \"Seeing sound\" 2027 video team",
+    "\"Смотрим на звук\" ТЮФ докладчик команда Москва 2026 результаты site:results.iypt.ru",
+    "\"Visualize a sua voz\" 2017 DOI 10.26843 Moura",
+    "\"Смотрим на звук\" \"МосТЮФ\" финал команды 2026 трансляция",
+    "\"Laser spirograph\" Ballegeer 1982 abstract Lissajous",
+    "\"sound visualizer\" \"balloon\" mirror physics Lissajous membrane laser nonlinear vibration research paper oscilloscope DIY",
+    "\"laser\" \"espelho\" membrana \"alto-falante\" osciloscópio de laser frequências figuras Lissajous física artigo Brasil",
+    "\"визуализатор звука\" \"зеркало\" лазер мембрана измерение узоры фигуры исследовательская работа школьники",
+    "\"IYPT 2027\" \"Seeing sound\" experiment analysis solution \"membrane\" 2027 physics 6 filetype:pdf -problems",
+    "\"laser oscilloscope\" balloon mirror \"Lissajous\" physics education study doi membrane pattern driven loudspeaker laser",
+    "\"vibrating membrane\" laser \"Lissajous\" mirror patterns speakers standing waves reddit physics stackexchange",
+    "\"Kharidehal\" \"sound visualizer\" mirror membrane CSAAPT balloon laser",
+    "\"Миронов\" \"Лазерная визуализация звука\" физика 2023 школьник дмип.рф",
+    "\"TheTruncale\" laser pattern membrane eardrum videos youtube scanning \"mode\"",
+    "\"curvas de Lissajous\" espelho central membrana alto-falante figuras 2014 frequencias Cícero",
+    "\"Uma abordagem teórica e experimental do oscilador harmônico\" 10.1590 Cena 2302 DOI membrana",
+    "\"Lissajous\" \"balloon\" nonlinear reflections membrane \"Cena\" experiments laser"
+  ]
+}
